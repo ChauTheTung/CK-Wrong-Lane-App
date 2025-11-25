@@ -1,0 +1,279 @@
+2025-09-13 15:23:11,644 [INFO] Config lanes: moto=1, other=2
+2025-09-13 15:23:19,912 [INFO] Config lanes: moto=1, other=2
+2025-09-13 15:23:19,913 [INFO] User uploaded video: phamvandong.mp4
+2025-09-13 15:23:28,342 [INFO] Config lanes: moto=1, other=3
+2025-09-13 15:23:28,343 [INFO] User uploaded video: phamvandong.mp4
+2025-09-13 15:23:30,314 [INFO] Config lanes: moto=1, other=3
+2025-09-13 15:23:30,315 [INFO] User uploaded video: phamvandong.mp4
+2025-09-13 15:23:32,489 [INFO] Saved temp video -> temp_video.mp4
+2025-09-13 15:23:32,489 [INFO] Start mode = draw
+2025-09-13 15:23:32,492 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-09-13 15:24:49,432 [INFO] Config lanes: moto=1, other=3
+2025-09-13 15:24:49,434 [INFO] User uploaded video: phamvandong.mp4
+2025-09-13 15:24:52,184 [INFO] Config lanes: moto=1, other=3
+2025-09-13 15:24:52,185 [INFO] User uploaded video: phamvandong.mp4
+2025-09-13 15:24:54,576 [INFO] Config lanes: moto=1, other=3
+2025-09-13 15:24:54,576 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:03:58,300 [INFO] Config lanes: moto=1, other=2
+2025-09-14 18:04:06,372 [INFO] Config lanes: moto=1, other=2
+2025-09-14 18:04:06,372 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:04:15,757 [INFO] Config lanes: moto=1, other=2
+2025-09-14 18:04:15,757 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:04:17,839 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:04:19,385 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:04:19,715 [INFO] Saved temp video -> temp_video.mp4
+2025-09-14 18:04:19,715 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-09-14 18:04:19,715 [INFO] Start mode = json_custom
+2025-09-14 18:04:19,715 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-09-14 18:04:48,738 [INFO] User uploaded video: phamvandong.mp4
+2025-09-14 18:04:50,795 [INFO] User uploaded video: phamvandong.mp4
+2025-09-16 08:05:09,168 [INFO] Config lanes: moto=1, other=2
+2025-09-16 08:05:18,216 [INFO] Config lanes: moto=0, other=2
+2025-09-16 08:05:18,369 [ERROR] Task exception was never retrieved
+2025-11-23 17:10:40,157 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:11:57,553 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:11:57,553 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:12:06,842 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:12:06,842 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:12:06,915 [INFO] Saved temp video -> temp_video.mp4
+2025-11-23 17:12:06,915 [INFO] Start mode = draw
+2025-11-23 17:12:06,916 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-23 17:14:23,788 [INFO] Analysis finished successfully
+2025-11-23 17:15:36,729 [INFO] Config lanes: moto=1, other=3
+2025-11-23 17:15:36,730 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:15:39,436 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:15:39,437 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:15:39,656 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:15:39,657 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:15:39,730 [INFO] Saved temp video -> temp_video.mp4
+2025-11-23 17:15:39,731 [INFO] Start mode = draw
+2025-11-23 17:15:39,732 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-23 17:15:54,715 [INFO] Analysis finished successfully
+2025-11-23 17:20:17,665 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:20:48,784 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:20:48,784 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:20:52,424 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:20:52,425 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:20:52,671 [INFO] Saved temp video -> temp_video.mp4
+2025-11-23 17:20:52,671 [INFO] Start mode = draw
+2025-11-23 17:20:52,673 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-23 17:21:38,842 [INFO] Analysis finished successfully
+2025-11-23 17:21:45,786 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:21:45,786 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:22:27,309 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:23:00,619 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:23:27,417 [INFO] Config lanes: moto=1, other=3
+2025-11-23 17:23:28,807 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:23:41,205 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:43,164 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:43,166 [INFO] Error: JSON file required but not uploaded
+2025-11-23 17:23:46,738 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:23:46,739 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:52,303 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:23:52,303 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:56,501 [INFO] Config lanes: moto=2, other=2
+2025-11-23 17:23:56,501 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:57,449 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:23:57,449 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:59,734 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:23:59,734 [INFO] User uploaded video: phamvandong.mp4
+2025-11-23 17:23:59,980 [INFO] Saved temp video -> temp_video.mp4
+2025-11-23 17:23:59,981 [INFO] Start mode = draw
+2025-11-23 17:23:59,984 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-23 17:24:21,434 [INFO] Analysis finished successfully
+2025-11-23 17:25:57,316 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:29:51,278 [INFO] Config lanes: moto=1, other=2
+2025-11-23 17:29:51,278 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:29:56,283 [INFO] Config lanes: moto=2, other=2
+2025-11-23 17:29:56,283 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:30:06,092 [INFO] Config lanes: moto=2, other=3
+2025-11-23 17:30:06,092 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:30:10,063 [INFO] Config lanes: moto=1, other=3
+2025-11-23 17:30:10,063 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:30:10,266 [INFO] Config lanes: moto=1, other=3
+2025-11-23 17:30:10,266 [INFO] User uploaded video: video1.mp4
+2025-11-23 17:30:10,363 [INFO] Saved temp video -> temp_video.mp4
+2025-11-23 17:30:10,363 [INFO] Start mode = draw
+2025-11-23 17:30:10,364 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-23 17:30:48,332 [INFO] Analysis finished successfully
+2025-11-24 12:30:00,883 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:30:17,751 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:30:17,752 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:30:57,555 [INFO] Config lanes: moto=1, other=3
+2025-11-24 12:30:57,556 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:30:59,076 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:30:59,077 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:31:00,940 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:31:00,940 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:31:01,069 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:31:01,070 [INFO] Start mode = draw
+2025-11-24 12:31:01,071 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:32:54,814 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:32:54,815 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:34:47,758 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:34:47,758 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:34:54,035 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:35:03,020 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:35:03,020 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:35:06,838 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:35:08,373 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:35:08,643 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:35:08,644 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:35:08,645 [INFO] Start mode = json_custom
+2025-11-24 12:35:08,646 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:35:22,963 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:35:29,129 [INFO] User uploaded video: video1.mp4
+2025-11-24 12:35:29,239 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:35:29,240 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:35:29,240 [INFO] Start mode = json_custom
+2025-11-24 12:35:29,242 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:35:59,507 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:36:14,868 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:36:17,680 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:36:17,981 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:36:17,982 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:36:17,982 [INFO] Start mode = json_custom
+2025-11-24 12:36:17,984 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:49:48,275 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:50:22,136 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:50:22,136 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:50:29,643 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:50:29,644 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:50:29,715 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:50:29,715 [INFO] Start mode = draw
+2025-11-24 12:50:29,717 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:50:50,261 [INFO] Analysis finished successfully
+2025-11-24 12:50:51,916 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:50:51,917 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:50:52,008 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:50:52,009 [INFO] Start mode = draw
+2025-11-24 12:50:52,010 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:52:25,189 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:52:25,190 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:52:42,979 [INFO] Config lanes: moto=1, other=2
+2025-11-24 12:52:42,979 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:52:44,587 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:52:46,544 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:52:46,628 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:52:46,629 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:52:46,629 [INFO] Start mode = json_custom
+2025-11-24 12:52:46,632 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:53:14,325 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:16,892 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:16,966 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:53:16,967 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:53:16,967 [INFO] Start mode = json_custom
+2025-11-24 12:53:16,968 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:53:24,570 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:26,878 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:26,945 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:53:26,946 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:53:26,946 [INFO] Start mode = json_custom
+2025-11-24 12:53:26,948 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:53:46,706 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:48,334 [INFO] User uploaded video: bentre.mp4
+2025-11-24 12:53:48,408 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:53:48,409 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:53:48,409 [INFO] Start mode = json_custom
+2025-11-24 12:53:48,410 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:53:58,118 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:54:15,411 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:54:17,892 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 12:54:18,131 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 12:54:18,132 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 12:54:18,132 [INFO] Start mode = json_custom
+2025-11-24 12:54:18,134 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 12:54:39,506 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:48:35,305 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:49:06,981 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:49:06,982 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:49:11,231 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:49:11,233 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:49:11,397 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:49:11,397 [INFO] Start mode = draw
+2025-11-24 22:49:11,400 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:50:12,226 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:50:12,228 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:50:29,057 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:50:29,058 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:50:32,515 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:50:32,516 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:50:40,647 [INFO] Config lanes: moto=1, other=2
+2025-11-24 22:50:40,649 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:50:47,432 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:50:50,294 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:50:50,885 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:50:50,888 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:50:50,889 [INFO] Start mode = json_custom
+2025-11-24 22:50:50,893 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:51:10,114 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:51:12,304 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:51:12,927 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:51:12,930 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:51:12,931 [INFO] Start mode = json_custom
+2025-11-24 22:51:12,934 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:51:24,229 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:51:27,062 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:51:27,696 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:51:27,700 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:51:27,701 [INFO] Start mode = json_custom
+2025-11-24 22:51:27,704 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:51:48,242 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:51:58,659 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:52:01,826 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:52:02,052 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:52:02,055 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:52:02,055 [INFO] Start mode = json_custom
+2025-11-24 22:52:02,059 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:52:17,487 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:52:19,404 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:52:19,948 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:52:19,951 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:52:19,952 [INFO] Start mode = json_custom
+2025-11-24 22:52:19,954 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:52:32,752 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:52:40,786 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:52:43,622 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:52:43,868 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:52:43,871 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:52:43,872 [INFO] Start mode = json_custom
+2025-11-24 22:52:43,875 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:53:02,248 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:53:06,345 [INFO] User uploaded video: bentre.mp4
+2025-11-24 22:53:06,527 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:53:06,530 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:53:06,531 [INFO] Start mode = json_custom
+2025-11-24 22:53:06,533 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:53:18,566 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:53:20,444 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:53:21,050 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:53:21,054 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:53:21,054 [INFO] Start mode = json_custom
+2025-11-24 22:53:21,056 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-24 22:53:35,382 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:53:37,504 [INFO] User uploaded video: phamvandong.mp4
+2025-11-24 22:53:38,142 [INFO] Saved temp video -> temp_video.mp4
+2025-11-24 22:53:38,145 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-24 22:53:38,146 [INFO] Start mode = json_custom
+2025-11-24 22:53:38,149 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-25 12:50:07,995 [INFO] Config lanes: moto=1, other=2
+2025-11-25 12:50:11,158 [INFO] Config lanes: moto=1, other=2
+2025-11-25 12:51:09,860 [INFO] Config lanes: moto=1, other=2
+2025-11-25 12:51:09,862 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:51:13,862 [INFO] Config lanes: moto=1, other=3
+2025-11-25 12:51:13,864 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:51:14,179 [INFO] Config lanes: moto=1, other=3
+2025-11-25 12:51:14,180 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:51:14,710 [INFO] Saved temp video -> temp_video.mp4
+2025-11-25 12:51:14,711 [INFO] Start mode = draw
+2025-11-25 12:51:14,714 [INFO] Start running YOLO + OpenCV (main_streamlit)
+2025-11-25 12:52:01,782 [INFO] Config lanes: moto=1, other=3
+2025-11-25 12:52:01,784 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:52:26,923 [INFO] Config lanes: moto=1, other=3
+2025-11-25 12:52:26,925 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:52:30,796 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:52:32,615 [INFO] User uploaded video: phamvandong.mp4
+2025-11-25 12:52:33,296 [INFO] Saved temp video -> temp_video.mp4
+2025-11-25 12:52:33,299 [INFO] Loaded custom lane JSON -> temp_lanes.json
+2025-11-25 12:52:33,300 [INFO] Start mode = json_custom
+2025-11-25 12:52:33,303 [INFO] Start running YOLO + OpenCV (main_streamlit)
